@@ -36,6 +36,13 @@ async function loadTasks() {
 }
 
 function render(tasks) {
+
+   item.className = 'task-item priority-' + (t.priority || 'medium') + (t.completed ? ' done' : '');
+const priority = document.createElement('span');
+priority.className = 'task-priority';
+priority.textContent = (t.priority || 'medium') + ' priority';
+
+item.append(title, priority, desc, status, toggle, edit, del);
   list.innerHTML = '';
   tasks.forEach(t => {
     const item = document.createElement('div');
