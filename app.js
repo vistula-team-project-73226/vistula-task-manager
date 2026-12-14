@@ -87,6 +87,7 @@ function startEdit(t) {
   descInput.value = t.description || '';
   submitBtn.textContent = 'Save changes';
   titleInput.focus();
+  priorityInput.value = t.priority || 'medium'; 
 }
 
 function resetForm() {
