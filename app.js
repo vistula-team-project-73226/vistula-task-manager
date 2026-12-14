@@ -1,6 +1,8 @@
 let config, baseUrl, headers;
 let editingId = null;
 
+
+const priorityInput = document.getElementById('task-priority');
 const form = document.getElementById('task-form');
 const titleInput = document.getElementById('task-title');
 const descInput = document.getElementById('task-description');
